@@ -1,21 +1,43 @@
 # Syndicate Mod Manager
 
-A small mod manager for Assassin's Creed Syndicate on Windows. Native C, no dependencies.
+A mod manager for Assassin's Creed Syndicate on Windows. It finds the game, turns mods on or off with a switch, and keeps the original files so you can always go back.
 
-![Syndicate Mod Manager](docs/screenshot.png)
+<p align="center"><img src="docs/screenshot.png" width="800" alt="Main window: the mod list with an on/off switch for each mod, and the Play and Add mod buttons"></p>
+
+**[Download the installer](https://github.com/DarioStar999/Syndicate-Mod-Manager/releases/latest/download/SyndicateModManager-Setup.exe)** (66 MB, two mods included)
 
 ## Install
 
-Download `SyndicateModManager-Setup.exe` from [Releases](../../releases/latest) and run it. It needs 64-bit Windows 10 (2018 or later) or Windows 11, and no administrator rights. The program is not signed, so Windows may show an "unknown publisher" warning.
+<p align="center"><img src="docs/installer.png" width="800" alt="Installer: choice of folder, included mods and desktop shortcut"></p>
 
-## What it does
+1. Run `SyndicateModManager-Setup.exe`.
+2. Choose the folder and the mods you want, then press **Install**.
+3. Open the program, turn your mods on and press **Apply** with the game closed.
 
-- Finds the game by itself: Steam, Ubisoft Connect and Epic Games, on any drive.
-- Turns mods on and off, and keeps the original files so you can always go back.
-- Imports mods from `.zip`, `.7z`, `.rar`, `.forge` and `.data`.
-- Updates itself. New versions are downloaded from this repository's releases, checked against the SHA-256 published by GitHub, and installed when you press **Update** or close the program.
+You need 64-bit Windows 10 (2018 or later) or Windows 11. Administrator rights are not required. The program is not signed, so Windows may show an "unknown publisher" warning.
 
-Close the game before pressing **Apply**.
+## Features
+
+- **Finds the game by itself.** It looks for Steam, Ubisoft Connect and Epic Games installs on every drive. You can also choose the folder by hand.
+- **Goes back to the original.** Turn every mod off and press **Apply**.
+- **Adds mods from files.** It accepts `.zip`, `.7z`, `.rar`, `.forge` and `.data`, also dropped onto the window.
+- **Handles conflicts.** When two mods change the same thing, the one higher in the list wins.
+- **Leaves the game program alone.** It never changes the game's `.exe` or your saves.
+
+## Included mods
+
+| Mod | What it changes |
+|---|---|
+| DualSense Icons | PS5 buttons in every menu |
+| Evie HD | 4K face and more natural hair. Applying it takes a few minutes, because it rewrites about 13 GB |
+
+Both are optional and start turned off.
+
+## Automatic updates
+
+<p align="center"><img src="docs/update.png" width="800" alt="Main window with a new version ready and the Update button"></p>
+
+When a new version is out, the program downloads it from this repository and checks it against the SHA-256 published by GitHub. Press **Update** to install it at once, or close the program and it will be installed then. Your mods and settings stay as they are.
 
 ## Uninstall
 
@@ -34,6 +56,10 @@ You need Visual Studio 2022 Build Tools with the C++ workload.
 1. Change the version in `src/versione.h`.
 2. Run `src\compila-setup.bat`.
 3. Create a release tagged `vX.Y.Z` with both files from `dist`, keeping their names.
+
+## Tested on
+
+The Steam version, on Windows 11. Ubisoft Connect and Epic Games were only tested with simulated installs. If something does not work there, please open an issue.
 
 ## Notes
 
