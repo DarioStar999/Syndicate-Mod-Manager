@@ -1,0 +1,8 @@
+dist/
+mods/
+originali/
+config.json
+*.exe
+*.old
+*.new
+*.modtmp
