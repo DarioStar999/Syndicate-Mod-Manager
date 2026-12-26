@@ -61,6 +61,8 @@ You need Visual Studio 2022 Build Tools with the C++ workload.
 
 The Steam version, on Windows 11. Ubisoft Connect and Epic Games were only tested with simulated installs. If something does not work there, please open an issue.
 
-## Notes
+## License
 
-Unofficial fan project, not affiliated with Ubisoft. Assassin's Creed and its artwork belong to Ubisoft.
+The source code is released under the [MIT License](LICENSE). The license does not cover the artwork of Evie Frye or the game files inside the included mods, which belong to Ubisoft.
+
+This is an unofficial fan project, not affiliated with Ubisoft. Assassin's Creed is a trademark of Ubisoft.
